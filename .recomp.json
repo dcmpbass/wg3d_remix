@@ -1,0 +1,32 @@
+{
+  "game": "Wayne Gretzky's 3D Hockey",
+  "system": "N64",
+  "type": "decomp",
+  "project": "wg3d_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-14: 3,028/5,860 rows marked matched; 498,656/2,582,052 recorded bytes (19.31%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "original": [
+    {
+      "serial": "NWGE",
+      "region": "North America",
+      "sha1": "400aa84811f1f2f6c62c756b43b54d534d5a5ec8"
+    },
+    {
+      "serial": "NWGE",
+      "region": "North America",
+      "sha1": "91f33097c5da2c3480e0a9f04f7463cea16b176b"
+    },
+    {
+      "serial": "NWGJ",
+      "region": "Japan",
+      "sha1": "d8edc3b462bf80b48c98fb36032b8aca95164055"
+    },
+    {
+      "serial": "NWGP",
+      "region": "Europe",
+      "sha1": "d9a6ba9a6e75a198e995af3c4c81f4cfb3830c64"
+    }
+  ]
+}
