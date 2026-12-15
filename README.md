@@ -11,5 +11,3 @@ This tree contains documentation and metadata only. Bring your own supported cop
 ## Related work
 
 - [geno55/wg3d-recomp](https://github.com/geno55/wg3d-recomp)
-
-We welcome cooperation with existing projects. A project row does not reserve a game or confer exclusive ownership.
